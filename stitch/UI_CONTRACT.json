@@ -1,0 +1,500 @@
+[
+  {
+    "screenId": "e8335c161a274f9284fcd1cd8471d87c",
+    "screenTitle": "Record Editor - Focused Note Pin",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Back to Operations",
+        "line": 114
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Save Record",
+        "line": 196
+      },
+      {
+        "type": "input",
+        "label": "Enter a descriptive title",
+        "inputType": "text",
+        "placeholder": "Enter a descriptive title",
+        "line": 144
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 154
+      },
+      {
+        "type": "input",
+        "label": "date",
+        "inputType": "date",
+        "line": 171
+      },
+      {
+        "type": "input",
+        "label": "Add additional context or notes here...",
+        "inputType": "textarea",
+        "placeholder": "Add additional context or notes here...",
+        "line": 183
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 130
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Back to Operations",
+        "line": 114
+      },
+      {
+        "type": "button",
+        "label": "Cancel",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Save Record",
+        "line": 196
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Enter a descriptive title",
+        "inputType": "text",
+        "placeholder": "Enter a descriptive title",
+        "line": 144
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 154
+      },
+      {
+        "type": "input",
+        "label": "date",
+        "inputType": "date",
+        "line": 171
+      },
+      {
+        "type": "input",
+        "label": "Add additional context or notes here...",
+        "inputType": "textarea",
+        "placeholder": "Add additional context or notes here...",
+        "line": 183
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 8,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "01083de3efac468d9b082dd3c55e8831",
+    "screenTitle": "Insights - Focused Note Pin",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Privacy Policy",
+        "href": "#",
+        "line": 331
+      },
+      {
+        "type": "link",
+        "label": "Terms of Service",
+        "href": "#",
+        "line": 332
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 333
+      },
+      {
+        "type": "button",
+        "label": "Create New",
+        "line": 134
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Filter Insights",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Export Summary",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 238
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 144
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 148
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 154
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 158
+      },
+      {
+        "type": "link",
+        "label": "Privacy Policy",
+        "href": "#",
+        "line": 331
+      },
+      {
+        "type": "link",
+        "label": "Terms of Service",
+        "href": "#",
+        "line": 332
+      },
+      {
+        "type": "link",
+        "label": "Support",
+        "href": "#",
+        "line": 333
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Create New",
+        "line": 134
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 174
+      },
+      {
+        "type": "button",
+        "label": "Filter Insights",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "Export Summary",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 238
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 13,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "0ac18ad16eb348618aa6c91b2f6fc70f",
+    "screenTitle": "Record Operations - Focused Note Pin",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 152
+      },
+      {
+        "type": "button",
+        "label": "Create New",
+        "line": 118
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "Date Range",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 257
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 292
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 310
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 322
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 355
+      },
+      {
+        "type": "button",
+        "label": "Open Full",
+        "line": 358
+      },
+      {
+        "type": "input",
+        "label": "Search records...",
+        "inputType": "text",
+        "placeholder": "Search records...",
+        "line": 178
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 182
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "Editor",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 152
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Create New",
+        "line": 118
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "Date Range",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "Retry Load",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 257
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 275
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 292
+      },
+      {
+        "type": "button",
+        "label": "Select",
+        "line": 310
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 322
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 355
+      },
+      {
+        "type": "button",
+        "label": "Open Full",
+        "line": 358
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search records...",
+        "inputType": "text",
+        "placeholder": "Search records...",
+        "line": 178
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 182
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 20,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
