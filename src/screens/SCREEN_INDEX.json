@@ -1,0 +1,252 @@
+[
+  {
+    "screenId": "e8335c161a274f9284fcd1cd8471d87c",
+    "title": "Record Editor - Focused Note Pin",
+    "componentName": "RecordEditorFocusedNotePin",
+    "file": "src/screens/RecordEditorFocusedNotePin.tsx",
+    "buttons": 3,
+    "inputs": 2,
+    "links": 0,
+    "actions": [
+      {
+        "id": "back-to-operations-1",
+        "kind": "button",
+        "label": "Back to Operations",
+        "index": 0
+      },
+      {
+        "id": "cancel-2",
+        "kind": "button",
+        "label": "Cancel",
+        "index": 1
+      },
+      {
+        "id": "save-record-3",
+        "kind": "button",
+        "label": "Save Record",
+        "index": 2
+      }
+    ]
+  },
+  {
+    "screenId": "01083de3efac468d9b082dd3c55e8831",
+    "title": "Insights - Focused Note Pin",
+    "componentName": "InsightsFocusedNotePin",
+    "file": "src/screens/InsightsFocusedNotePin.tsx",
+    "buttons": 5,
+    "inputs": 0,
+    "links": 8,
+    "actions": [
+      {
+        "id": "create-new-1",
+        "kind": "button",
+        "label": "Create New",
+        "index": 0
+      },
+      {
+        "id": "menu-2",
+        "kind": "button",
+        "label": "Menu",
+        "index": 1
+      },
+      {
+        "id": "filter-insights-3",
+        "kind": "button",
+        "label": "Filter Insights",
+        "index": 2
+      },
+      {
+        "id": "export-summary-4",
+        "kind": "button",
+        "label": "Export Summary",
+        "index": 3
+      },
+      {
+        "id": "more-horiz-5",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 4
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "editor-2",
+        "kind": "link",
+        "label": "Editor",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "privacy-policy-6",
+        "kind": "link",
+        "label": "Privacy Policy",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "terms-of-service-7",
+        "kind": "link",
+        "label": "Terms of Service",
+        "href": "#",
+        "index": 6
+      },
+      {
+        "id": "support-8",
+        "kind": "link",
+        "label": "Support",
+        "href": "#",
+        "index": 7
+      }
+    ]
+  },
+  {
+    "screenId": "0ac18ad16eb348618aa6c91b2f6fc70f",
+    "title": "Record Operations - Focused Note Pin",
+    "componentName": "RecordOperationsFocusedNotePin",
+    "file": "src/screens/RecordOperationsFocusedNotePin.tsx",
+    "buttons": 13,
+    "inputs": 1,
+    "links": 5,
+    "actions": [
+      {
+        "id": "create-new-1",
+        "kind": "button",
+        "label": "Create New",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "button",
+        "label": "Settings",
+        "index": 2
+      },
+      {
+        "id": "date-range-4",
+        "kind": "button",
+        "label": "Date Range",
+        "index": 3
+      },
+      {
+        "id": "add-5",
+        "kind": "button",
+        "label": "Add",
+        "index": 4
+      },
+      {
+        "id": "retry-load-6",
+        "kind": "button",
+        "label": "Retry Load",
+        "index": 5
+      },
+      {
+        "id": "select-7",
+        "kind": "button",
+        "label": "Select",
+        "index": 6
+      },
+      {
+        "id": "select-8",
+        "kind": "button",
+        "label": "Select",
+        "index": 7
+      },
+      {
+        "id": "select-9",
+        "kind": "button",
+        "label": "Select",
+        "index": 8
+      },
+      {
+        "id": "select-10",
+        "kind": "button",
+        "label": "Select",
+        "index": 9
+      },
+      {
+        "id": "close-11",
+        "kind": "button",
+        "label": "Close",
+        "index": 10
+      },
+      {
+        "id": "edit-12",
+        "kind": "button",
+        "label": "Edit",
+        "index": 11
+      },
+      {
+        "id": "open-full-13",
+        "kind": "button",
+        "label": "Open Full",
+        "index": 12
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "editor-2",
+        "kind": "link",
+        "label": "Editor",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      }
+    ]
+  }
+]
