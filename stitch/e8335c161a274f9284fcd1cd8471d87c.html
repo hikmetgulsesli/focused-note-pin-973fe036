@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Record Editor - Focused Note Pin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#fe9562",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary-container": "#54647a",
+                        "background": "#f7f9fb",
+                        "on-tertiary-fixed-variant": "#7a3003",
+                        "tertiary": "#511c00",
+                        "tertiary-fixed-dim": "#ffb694",
+                        "surface-container": "#eceef0",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-bright": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "inverse-on-surface": "#eff1f3",
+                        "outline": "#777584",
+                        "on-background": "#191c1e",
+                        "on-error-container": "#93000a",
+                        "secondary": "#505f76",
+                        "surface-variant": "#e0e3e5",
+                        "inverse-surface": "#2d3133",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-primary-container": "#a9a7ff",
+                        "primary": "#1f108e",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2dfff",
+                        "primary-container": "#3730a3",
+                        "secondary-fixed": "#d3e4fe",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-dim": "#d8dadc",
+                        "on-primary-fixed": "#0f0069",
+                        "on-tertiary-fixed": "#351000",
+                        "tertiary-container": "#752c00",
+                        "outline-variant": "#c8c4d5",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-container": "#d0e1fb",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface": "#f7f9fb",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#3b35a7",
+                        "on-surface": "#191c1e",
+                        "surface-tint": "#544fc0",
+                        "on-surface-variant": "#464553"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "gutter": "16px",
+                        "margin": "24px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "base": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "code": ["monospace"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "code": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .input-focus-ring:focus-within {
+            border-color: #1f108e;
+            box-shadow: 0 0 0 2px rgba(31, 16, 142, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- Top Navigation (Suppressed per instructions for linear/transactional intent, but context implies we are deep in editing. A header is needed for the 'Back' action. Creating a focused contextual header) -->
+<header class="bg-surface-container-lowest border-b border-outline-variant w-full h-14 flex items-center px-margin sticky top-0 z-50">
+<div class="flex-1 flex items-center gap-sm">
+<button aria-label="Back to Operations" class="text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center h-8 w-8 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="h-4 w-[1px] bg-outline-variant mx-2"></div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Edit Record</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="inline-flex items-center gap-xs px-2 py-1 bg-surface-container-low rounded text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+                Draft - Unsaved Changes
+            </span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col items-center py-xl px-margin">
+<div class="w-full max-w-3xl bg-surface-container-lowest border border-outline-variant rounded-lg p-lg shadow-sm mb-[100px]">
+<form class="space-y-xl" id="record-form">
+<!-- Header Info -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Pin Details</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Update the core information for this pinned record.</p>
+</div>
+<hr class="border-t border-outline-variant"/>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Pin Title (Required) -->
+<div class="md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="pin_title">
+                            Pin Title <span class="text-error">*</span>
+</label>
+<div class="relative rounded-DEFAULT border border-outline-variant bg-surface-container-lowest input-focus-ring transition-all duration-200 group">
+<input aria-describedby="title-error" class="block w-full border-0 bg-transparent py-2 px-3 text-on-surface placeholder:text-outline focus:ring-0 font-body-md text-body-md" id="pin_title" name="pin_title" placeholder="Enter a descriptive title" required="" type="text"/>
+</div>
+<p class="mt-1 font-body-sm text-body-sm text-error hidden" id="title-error">Title is required.</p>
+</div>
+<!-- Pin Category -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="pin_category">
+                            Pin Category
+                        </label>
+<div class="relative rounded-DEFAULT border border-outline-variant bg-surface-container-lowest input-focus-ring transition-all duration-200">
+<select class="block w-full border-0 bg-transparent py-2 pl-3 pr-10 text-on-surface focus:ring-0 font-body-md text-body-md appearance-none" id="pin_category" name="pin_category">
+<option disabled="" selected="" value="">Select a category</option>
+<option value="operations">Operations</option>
+<option value="research">Research</option>
+<option value="archived">Archived</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2">
+<span class="material-symbols-outlined text-outline" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Due Date -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="due_date">
+                            Due Date
+                        </label>
+<div class="relative rounded-DEFAULT border border-outline-variant bg-surface-container-lowest input-focus-ring transition-all duration-200">
+<input class="block w-full border-0 bg-transparent py-2 px-3 text-on-surface focus:ring-0 font-body-md text-body-md [color-scheme:light]" id="due_date" name="due_date" type="date"/>
+</div>
+</div>
+<!-- Description (Optional) -->
+<div class="md:col-span-2">
+<div class="flex justify-between items-baseline mb-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="description">
+                                Description
+                            </label>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Optional</span>
+</div>
+<div class="relative rounded-DEFAULT border border-outline-variant bg-surface-container-lowest input-focus-ring transition-all duration-200">
+<textarea class="block w-full border-0 bg-transparent py-2 px-3 text-on-surface placeholder:text-outline focus:ring-0 font-body-md text-body-md resize-y" id="description" name="description" placeholder="Add additional context or notes here..." rows="5"></textarea>
+</div>
+</div>
+</div>
+</form>
+</div>
+</main>
+<!-- Sticky Footer for Actions -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant py-sm px-margin shadow-[0_-4px_12px_rgba(0,0,0,0.05)] z-40">
+<div class="max-w-3xl mx-auto flex items-center justify-end gap-md">
+<button class="px-4 py-2 bg-surface-container-lowest border border-outline-variant rounded text-secondary font-label-md text-label-md hover:bg-surface-container-low transition-colors" data-action="ACT_CANCEL_EDIT" type="button">
+                Cancel
+            </button>
+<button class="px-4 py-2 bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm" data-action="ACT_SAVE_RECORD" onclick="validateForm()" type="button">
+                Save Record
+            </button>
+</div>
+</div>
+<script>
+        function validateForm() {
+            const titleInput = document.getElementById('pin_title');
+            const errorMsg = document.getElementById('title-error');
+            const container = titleInput.closest('.relative');
+
+            if (!titleInput.value.trim()) {
+                errorMsg.classList.remove('hidden');
+                container.classList.add('border-error');
+                container.classList.remove('border-outline-variant');
+            } else {
+                errorMsg.classList.add('hidden');
+                container.classList.remove('border-error');
+                container.classList.add('border-outline-variant');
+                // Simulate save action
+                const btn = document.querySelector('[data-action="ACT_SAVE_RECORD"]');
+                const originalText = btn.innerText;
+                btn.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin mr-1">progress_activity</span> Saving...';
+                setTimeout(() => {
+                    btn.innerHTML = '<span class="material-symbols-outlined text-[16px] mr-1">check</span> Saved';
+                    btn.classList.replace('bg-primary', 'bg-green-700');
+                    setTimeout(() => {
+                        btn.innerHTML = originalText;
+                        btn.classList.replace('bg-green-700', 'bg-primary');
+                    }, 2000);
+                }, 1000);
+            }
+        }
+
+        // Simple input validation cleanup on typing
+        document.getElementById('pin_title').addEventListener('input', function(e) {
+            if(e.target.value.trim()) {
+                document.getElementById('title-error').classList.add('hidden');
+                e.target.closest('.relative').classList.remove('border-error');
+                e.target.closest('.relative').classList.add('border-outline-variant');
+            }
+        });
+    </script>
+</body></html>

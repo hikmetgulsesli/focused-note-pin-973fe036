@@ -1,0 +1,35 @@
+[
+  {
+    "screenId": "e8335c161a274f9284fcd1cd8471d87c",
+    "title": "Record Editor - Focused Note Pin",
+    "htmlFile": "e8335c161a274f9284fcd1cd8471d87c.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2VjN2ZjNThkMzM3ZDQwMjZhZDlhZDgzYmQzYTc1NDVmEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhMzODQyNzgxMzUxMjE0MzkzNjY1&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/focused-note-pin-973fe036/stitch/e8335c161a274f9284fcd1cd8471d87c.html",
+    "surfaceIds": [
+      "SURF_RECORD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "01083de3efac468d9b082dd3c55e8831",
+    "title": "Insights - Focused Note Pin",
+    "htmlFile": "01083de3efac468d9b082dd3c55e8831.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzNhNTZlMDk2MjI2ODRkMTRiNDExNDZlZDE0NGNkZmU2EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhMzODQyNzgxMzUxMjE0MzkzNjY1&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/focused-note-pin-973fe036/stitch/01083de3efac468d9b082dd3c55e8831.html",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "0ac18ad16eb348618aa6c91b2f6fc70f",
+    "title": "Record Operations - Focused Note Pin",
+    "htmlFile": "0ac18ad16eb348618aa6c91b2f6fc70f.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzYxMmI3MmQyODE4MDQ0NDU5YjgxYWEwYTkzZWFiMmJlEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhMzODQyNzgxMzUxMjE0MzkzNjY1&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/focused-note-pin-973fe036/stitch/0ac18ad16eb348618aa6c91b2f6fc70f.html",
+    "surfaceIds": [
+      "SURF_RECORD_OPERATIONS"
+    ]
+  }
+]

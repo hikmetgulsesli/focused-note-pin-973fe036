@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Insights - Focused Note Pin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#fe9562",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-secondary-container": "#54647a",
+                      "background": "#f7f9fb",
+                      "on-tertiary-fixed-variant": "#7a3003",
+                      "tertiary": "#511c00",
+                      "tertiary-fixed-dim": "#ffb694",
+                      "surface-container": "#eceef0",
+                      "surface-container-lowest": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#ffdbcc",
+                      "surface-bright": "#f7f9fb",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "inverse-on-surface": "#eff1f3",
+                      "outline": "#777584",
+                      "on-background": "#191c1e",
+                      "on-error-container": "#93000a",
+                      "secondary": "#505f76",
+                      "surface-variant": "#e0e3e5",
+                      "inverse-surface": "#2d3133",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "on-primary-container": "#a9a7ff",
+                      "primary": "#1f108e",
+                      "error": "#ba1a1a",
+                      "primary-fixed": "#e2dfff",
+                      "primary-container": "#3730a3",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container-high": "#e6e8ea",
+                      "surface-dim": "#d8dadc",
+                      "on-primary-fixed": "#0f0069",
+                      "on-tertiary-fixed": "#351000",
+                      "tertiary-container": "#752c00",
+                      "outline-variant": "#c8c4d5",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-container-low": "#f2f4f6",
+                      "secondary-container": "#d0e1fb",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "surface": "#f7f9fb",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#3b35a7",
+                      "on-surface": "#191c1e",
+                      "surface-tint": "#544fc0",
+                      "on-surface-variant": "#464553"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "gutter": "16px",
+                      "margin": "24px",
+                      "xl": "32px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "base": "4px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Inter"],
+                      "code": ["monospace"],
+                      "headline-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["18px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "code": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for minimal utilitarian feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e0e3e5;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #c8c4d5;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased flex h-screen overflow-hidden">
+<!-- Desktop SideNav -->
+<nav class="hidden md:flex flex-col h-full py-md bg-surface-container-low border-r border-outline-variant h-full w-64 flex-shrink-0 z-10 transition-all">
+<div class="px-md mb-lg">
+<div class="flex items-center gap-sm mb-xs">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Focused Note Pin</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant ml-10">Productivity Workspace</span>
+</div>
+<div class="px-md mb-lg">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-sm px-md rounded hover:bg-primary-container transition-colors duration-200 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                Create New
+            </button>
+</div>
+<div class="flex-1 overflow-y-auto px-sm flex flex-col gap-xs">
+<a class="flex items-center gap-md px-md py-sm rounded font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">list_alt</span>
+                Operations
+            </a>
+<a class="flex items-center gap-md px-md py-sm rounded font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-highest transition-all group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">edit_note</span>
+                Editor
+            </a>
+<a class="flex items-center gap-md px-md py-sm rounded font-label-md text-label-md border-l-4 border-primary text-primary bg-surface-container-high transition-all scale-[0.98]" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">analytics</span>
+                Insights
+            </a>
+</div>
+<div class="px-sm mt-auto pt-md border-t border-outline-variant">
+<a class="flex items-center gap-md px-md py-sm rounded font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+                Settings
+            </a>
+<a class="flex items-center gap-md px-md py-sm rounded font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">help</span>
+                Help
+            </a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0 h-full overflow-hidden">
+<!-- Mobile TopNavBar -->
+<header class="md:hidden flex justify-between items-center px-margin w-full h-14 bg-surface-container-lowest border-b border-outline-variant flex-shrink-0 z-10">
+<div class="flex items-center gap-sm">
+<div class="w-6 h-6 rounded bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Focused Note Pin</span>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Scrollable Canvas -->
+<main class="flex-1 overflow-y-auto bg-background">
+<div class="max-w-7xl mx-auto w-full p-margin lg:p-xl space-y-lg">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-md mb-md">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Insights</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Overview of record trends and status distribution.</p>
+</div>
+<div class="flex items-center gap-sm">
+<button class="flex items-center gap-xs px-md py-sm bg-surface-container-lowest border border-outline-variant rounded font-label-md text-label-md text-secondary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                            Filter Insights
+                        </button>
+<button class="flex items-center gap-xs px-md py-sm bg-surface-container-lowest border border-outline-variant rounded font-label-md text-label-md text-secondary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                            Export Summary
+                        </button>
+</div>
+</div>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md lg:gap-lg">
+<!-- Metric Card: Completion Rate -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Completion Rate</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px]">check_circle</span>
+</div>
+<div class="flex items-baseline gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface" style="font-size: 32px; line-height: 40px;">84%</span>
+<span class="font-label-md text-label-md text-secondary flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 2.4%</span>
+</div>
+</div>
+<!-- Metric Card: Avg Pins -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow">
+<div class="flex justify-between items-start">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Avg Pins per Day</span>
+<span class="material-symbols-outlined text-outline-variant text-[20px]">moving</span>
+</div>
+<div class="flex items-baseline gap-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface" style="font-size: 32px; line-height: 40px;">12.5</span>
+<span class="font-label-md text-label-md text-outline flex items-center">stable</span>
+</div>
+</div>
+<!-- Actionable Hints -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow relative overflow-hidden group cursor-pointer">
+<div class="absolute top-0 left-0 w-1 h-full bg-error"></div>
+<div class="flex justify-between items-start mb-sm ml-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Follow-up Required</span>
+<span class="material-symbols-outlined text-error text-[20px]">warning</span>
+</div>
+<div class="ml-sm mt-auto">
+<span class="font-headline-md text-headline-md text-on-surface block">3 Overdue Pins</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary transition-colors flex items-center gap-xs mt-xs">Review now <span class="material-symbols-outlined text-[14px]">arrow_forward</span></span>
+</div>
+</div>
+<!-- State Distribution Chart -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md lg:col-span-2 flex flex-col min-h-[300px]">
+<div class="flex justify-between items-center mb-lg border-b border-surface-variant pb-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Pins by Status</h2>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+<!-- Pseudo Chart Structure (Dense UI approach) -->
+<div class="flex-1 flex flex-col justify-center gap-lg px-sm">
+<!-- Status Row 1 -->
+<div class="flex items-center gap-md">
+<div class="w-32 font-label-md text-label-md text-on-surface-variant flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-primary"></div> Completed
+                                </div>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 65%;"></div>
+</div>
+<div class="w-12 text-right font-code text-code text-on-surface">342</div>
+</div>
+<!-- Status Row 2 -->
+<div class="flex items-center gap-md">
+<div class="w-32 font-label-md text-label-md text-on-surface-variant flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></div> In Progress
+                                </div>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim" style="width: 25%;"></div>
+</div>
+<div class="w-12 text-right font-code text-code text-on-surface">128</div>
+</div>
+<!-- Status Row 3 -->
+<div class="flex items-center gap-md">
+<div class="w-32 font-label-md text-label-md text-on-surface-variant flex items-center gap-xs">
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div> Backlog
+                                </div>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant" style="width: 10%;"></div>
+</div>
+<div class="w-12 text-right font-code text-code text-on-surface">45</div>
+</div>
+</div>
+</div>
+<!-- Recent Activity Feed -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col min-h-[300px]">
+<div class="flex justify-between items-center mb-md border-b border-surface-variant pb-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Recent Activity</h2>
+<span class="font-label-md text-label-md text-primary cursor-pointer hover:underline">View All</span>
+</div>
+<div class="flex-1 overflow-y-auto pr-sm -mr-sm space-y-sm">
+<!-- Activity Item 1 -->
+<div class="flex gap-sm p-sm hover:bg-surface-container-low rounded transition-colors">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover rounded-full" data-alt="A small, professional headshot portrait of a corporate employee on a plain white background, sharp focus, well-lit studio lighting, neutral business attire, minimalistic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD76fJbuuFWBYxKLy7od9UpTOEPi9UPgOmA4SKXzEVVneiJvK29l5cSCKTkVqucdm06-znWXt6Gd_V4pSCXA2wVyrz9v5M8DsMzxBnbiOkkF7QZQT8LwInM_YRdVLFd1FUE7_7-ebqKy7vjJ5kcBx_wPxpoGbBQBHda9gc5NvDGHXu0xWITtd1qBh3K4DJd-goZL3c7I3xaJNx7AvUbkyEAS1niytSHeYZYxEsrmDdxXc0rn6XXP0hreKqR6-d0w-XEAyTM1HRv02k"/>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface"><span class="font-medium">Sarah Jenkins</span> updated status of <span class="font-medium">Q3 Strategy Pin</span> to In Progress.</p>
+<p class="font-label-md text-label-md text-outline mt-xs">2 hours ago</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex gap-sm p-sm hover:bg-surface-container-low rounded transition-colors">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[16px]">comment</span>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface"><span class="font-medium">System</span> added a new automated insight note to <span class="font-medium">Revenue Targets</span>.</p>
+<p class="font-label-md text-label-md text-outline mt-xs">5 hours ago</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex gap-sm p-sm hover:bg-surface-container-low rounded transition-colors">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover rounded-full" data-alt="A minimalist close-up profile photo of a person wearing glasses looking off-camera, muted tones, professional corporate environment lighting, soft focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXAqoknfGdfVnc-bz272C8RZc2pjfD6esYvrTnZ5U_Gxwz0wZvw98up310MO827dpF8FOmAWD6esFr6DOgiHRq1avMUI5NPqvDtsBRciH_h9zAU78gNJ0oMoEwef1wgQo89I8ZuXrP-5rg6NJq6mZGUn6xquvJUQDHP1V0xHhc1htn3JtxPUaMWUNG1uMChW9qo9PqJOcxex1fYDAmI6A7Ok4HCaqoil4XZSkHRLeVOw2J3E00_bYd_dXwOPKfe4_eHT-PLyKcwUI"/>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface"><span class="font-medium">David Chen</span> completed <span class="font-medium">Onboarding Documentation</span>.</p>
+<p class="font-label-md text-label-md text-outline mt-xs">Yesterday at 14:30</p>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="flex gap-sm p-sm hover:bg-surface-container-low rounded transition-colors">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[16px]">edit_note</span>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface"><span class="font-medium">Elena Rodriguez</span> edited the description of <span class="font-medium">Design System V2</span>.</p>
+<p class="font-label-md text-label-md text-outline mt-xs">Yesterday at 09:15</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full py-sm bg-surface-container-lowest border-t border-outline-variant flex justify-between items-center px-margin max-w-7xl mx-auto mt-auto">
+<span class="font-label-md text-label-md text-on-surface-variant">© 2024 Focused Note Pin. All rights reserved.</span>
+<div class="flex gap-md">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Support</a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>
